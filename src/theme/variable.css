@@ -1,0 +1,28 @@
+:root {
+  --ion-font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sa-crema: #fbf5ea;
+  --sa-marron: #4a2c1d;
+  --sa-terracota: #c0623f;
+
+  --ion-background-color: #fbf5ea;
+  --ion-text-color: #4a2c1d;
+
+  --ion-color-primary: #c0623f;
+  --ion-color-primary-rgb: 192, 98, 63;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #a95638;
+  --ion-color-primary-tint: #c67253;
+
+  --ion-color-secondary: #4a2c1d;
+  --ion-color-secondary-rgb: 74, 44, 29;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #412719;
+  --ion-color-secondary-tint: #5c4132;
+
+  --ion-toolbar-background: #fbf5ea;
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-color: #9a8577;
+  --ion-tab-bar-color-selected: #c0623f;
+}
