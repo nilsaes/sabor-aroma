@@ -1,0 +1,4 @@
+body { background: var(--sa-crema); }
+h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; }
+ion-toolbar { --border-width: 0; }
+.titulo-app { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; color: var(--sa-marron); }
