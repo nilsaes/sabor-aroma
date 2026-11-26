@@ -1,0 +1,11 @@
+ion-card { border-radius: 16px; background: #fff; box-shadow: 0 4px 14px rgba(74, 44, 29, 0.1); }
+.fila { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.info { display: flex; flex-direction: column; }
+.precio { color: #8a7566; font-size: 0.85rem; }
+.cantidad { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.subtotal { color: var(--sa-terracota); }
+.resumen { padding: 8px 16px 24px; }
+.total { display: flex; justify-content: space-between; font-size: 1.2rem; padding: 12px 4px; }
+.total strong { color: var(--sa-terracota); }
+.centro { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 64px 24px; }
+.grande { font-size: 64px; color: var(--sa-terracota); }

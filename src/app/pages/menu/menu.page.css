@@ -1,0 +1,12 @@
+ion-card { border-radius: 18px; box-shadow: 0 4px 14px rgba(74, 44, 29, 0.12); background: #fff; }
+ion-img { height: 190px; object-fit: cover; }
+ion-img::part(image) { object-fit: cover; }
+ion-card-title { font-family: 'Playfair Display', Georgia, serif; margin-top: 6px; }
+ion-card-subtitle { color: var(--sa-terracota); font-weight: 600; font-size: 1rem; }
+ion-card-content ion-button { margin-top: 12px; --border-radius: 12px; }
+ion-segment { --background: transparent; }
+.centro { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 28px 24px; gap: 8px; }
+.grande { font-size: 56px; color: var(--sa-terracota); }
+.sk-img { height: 160px; margin: 0; }
+.img-fallo { height: 190px; display: flex; align-items: center; justify-content: center; background: #f1e3d3; color: var(--sa-terracota); font-size: 52px; }
+ion-card-header ion-badge { display: inline-block; width: auto; align-self: flex-start; padding: 4px 10px; border-radius: 10px; }
