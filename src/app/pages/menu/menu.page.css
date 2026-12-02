@@ -1,9 +1,26 @@
 ion-card { border-radius: 18px; box-shadow: 0 4px 14px rgba(74, 44, 29, 0.12); background: #fff; }
+imagen-contenedor {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: #f7f0e5;
+}
+.imagen-fondo {
+  position: absolute;
+  inset: -20px;
+  background-position: center;
+  background-size: cover;
+  filter: blur(14px);
+  opacity: 0.42;
+  transform: scale(1.08);
+}
 ion-img {
+  position: relative;
+  z-index: 1;
   display: block;
   width: 100%;
-  height: 250px;
-  background: #f7f0e5;
+  height: 220px;
   object-fit: contain;
 }
 ion-img::part(image) { object-fit: contain; }
@@ -14,5 +31,5 @@ ion-segment { --background: transparent; }
 .centro { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 28px 24px; gap: 8px; }
 .grande { font-size: 56px; color: var(--sa-terracota); }
 .sk-img { height: 160px; margin: 0; }
-.img-fallo { height: 250px; display: flex; align-items: center; justify-content: center; background: #f1e3d3; color: var(--sa-terracota); font-size: 52px; }
+.img-fallo { height: 220px; display: flex; align-items: center; justify-content: center; background: #f1e3d3; color: var(--sa-terracota); font-size: 52px; }
 ion-card-header ion-badge { display: inline-block; width: auto; align-self: flex-start; padding: 4px 10px; border-radius: 10px; }

@@ -44,7 +44,10 @@
         @if (imagenesFallidas().includes(p.id)) {
           <div class="img-fallo"><ion-icon name="fast-food-outline"></ion-icon></div>
         } @else {
-          <ion-img [src]="p.imagen" [alt]="p.nombre" (ionError)="falloImagen(p.id)"></ion-img>
+          <div class="imagen-contenedor">
+            <div class="imagen-fondo" [style.backgroundImage]="'url(' + p.imagen + ')'"></div>
+            <ion-img [src]="p.imagen" [alt]="p.nombre" (ionError)="falloImagen(p.id)"></ion-img>
+          </div>
         }
         <ion-card-header>
           <ion-badge color="secondary">{{ nombreCategoria(p.categoria) }}</ion-badge>
